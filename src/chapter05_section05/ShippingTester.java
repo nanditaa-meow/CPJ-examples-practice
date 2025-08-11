@@ -4,7 +4,7 @@ import org.junit.Test;
 
 import static org.junit.Assert.assertEquals;
 
-class ShippingTester {
+public class ShippingTester {
 
 	@Test
 	//Test CA, USA expect: 5
